@@ -306,6 +306,7 @@ section.band + section.band { padding-top: var(--section); }
   gap: 1.75rem 1.25rem;
 }
 .grid-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.grid-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -757,7 +758,8 @@ section.band + section.band { padding-top: var(--section); }
   .nav-list a:hover,
   .nav-list a[aria-current="page"] { background: var(--paper); border-bottom: 0; }
 
-  .grid-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .grid-6,
+  .grid-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -785,6 +787,7 @@ section.band + section.band { padding-top: var(--section); }
   .brand { font-size: var(--text-xs); white-space: normal; line-height: 1.25; }
   .site-nav { flex: none; }
   .grid-6,
+  .grid-5,
   .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .note-card { grid-template-columns: 1fr; }
   .note-card .card-media { aspect-ratio: 4 / 3; }
